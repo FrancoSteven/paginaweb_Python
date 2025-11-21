@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinturon Amarillo</title>
+    <link rel="stylesheet" href="E1.css">
+    <script src="E1.js"></script>
+</head>
+<body>
+    <header><nav>
+        <div class="nav1">
+            <h2 class="nav-title"><img src="images\assets\leaf.png" alt="imagen" class="leaf">EasyBay</h2>
+            <ul class="nav-links">
+                <li class="margen"><input type="text" name="busqueda" placeholder="Busqueda..." class="cuadrobusq">
+                    <img src="images\assets\search-dark.png" alt="imagen" class="search-dark"></li>
+                <li><a href="#" class="signin">Sign In</a></li>
+                <li><button onclick="Alerta()"><img src="images\assets\cart-dark.png" 
+                    alt="imagen" class="cart-dark"></button></li>
+            </ul>
+        </div>
+        <div class="nav2">
+            <ul class="nav-2links2">
+                <li><a href="#">Aeonium</a></li>
+                <li><a href="#">Anbdormischus</a></li>
+                <li><a href="#">Agave</a></li>
+                <li><a href="#">Aloe</a></li>
+                <li><a href="#">Anacampseros</a></li>
+                <li><a href="#">Aristaloe</a></li>
+                <li><a href="#">More...</a></li>
+            </ul>
+        </div>
+    </nav></header>
+    <h1>Your Soruce for Serious Succule Specialties</h1>
+    <div class="container">
+        <div id="message">
+            <img src="images\assets\alert-dark.png" alt="imagen" class="alert-dark">
+            <p>This site makes use of third-party cookies, by clicking "I aceppt" you agree to the terms outlined in 
+            our <a href="#">cookie policy</a></p><button class="btnmess" onclick="eliminar(this)">I Accept</button>
+        </div>
+
+        <div class="box-1">
+            <div class="izq">
+                <div class="izq1"><p>Discover succulent varieties one pot or rack at a time!<br><br>Discover--></p></div>
+                <div class="izq2" ><img onmouseover="mouse_dentro(this)" onmouseout="mouse_fuera(this)" src="images\assets\succulents-1.jpg" alt="imagen"></div>
+            </div>
+            <div class="der">
+                <div class="ders"><img src="images\assets\aloe-m.jpg" alt="imagen"></div>
+                <div class="deri"><p>Soothing aloe --></p></div>
+            </div>
+        </div>
+        <div class="box-2">
+            <ul>
+                <li><img src="images\assets\aeonium-s.jpg" alt="imagen">Aeonium</li>
+                <li><img src="images\assets\aloe-s.jpg" alt="imagen">Aloe</li>
+                <li><img src="images\assets\succulents-1.jpg" alt="imagen">Cactus</li>
+                <li><img src="images\assets\echeveria-s.jpg" alt="imagen">Echeveria</li>
+                <li><img src="images\assets\sedum-s.jpg" alt="imagen">Sedum</li>
+                <li><img src="images\assets\succulents-2.jpg" alt="imagen">Sempervivum</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
